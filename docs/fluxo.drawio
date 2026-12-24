@@ -1,0 +1,62 @@
+<?xml version="1.0" ?>
+<mxfile host="app.diagrams.net">
+ <diagram id="fluxo" name="Como funciona">
+  <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1169" pageHeight="560" math="0" shadow="0">
+   <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+    <mxCell id="t" value="&lt;b&gt;Será que essa compra pesa no cartão?&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Inter;fontColor=#1f1530;fontSize=26;" vertex="1" parent="1">
+     <mxGeometry x="40" y="20" width="900" height="40" as="geometry"/>
+    </mxCell>
+    <mxCell id="s" value="Do e-mail da fatura até a resposta, sem digitar nada." style="text;html=1;align=left;verticalAlign=middle;fontFamily=Inter;fontColor=#1f1530;fontSize=15;fontColor=#625a70;" vertex="1" parent="1">
+     <mxGeometry x="40" y="60" width="900" height="26" as="geometry"/>
+    </mxCell>
+    <mxCell id="n0" value="&lt;b style=&quot;font-size:16px&quot;&gt;App do Nubank&lt;/b&gt;&lt;br&gt;Você pede a fatura em CSV" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;strokeColor=none;fontFamily=Inter;fontSize=14;fillColor=#f1e6fc;fontColor=#1f1530;" vertex="1" parent="1">
+     <mxGeometry x="40" y="120" width="180" height="100" as="geometry"/>
+    </mxCell>
+    <mxCell id="n1" value="&lt;b style=&quot;font-size:16px&quot;&gt;Gmail&lt;/b&gt;&lt;br&gt;O arquivo chega por e-mail" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;strokeColor=none;fontFamily=Inter;fontSize=14;fillColor=#f1e6fc;fontColor=#1f1530;" vertex="1" parent="1">
+     <mxGeometry x="320" y="120" width="180" height="100" as="geometry"/>
+    </mxCell>
+    <mxCell id="n2" value="&lt;b style=&quot;font-size:16px&quot;&gt;Google Sheets&lt;/b&gt;&lt;br&gt;O Apps Script grava os lançamentos" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;strokeColor=none;fontFamily=Inter;fontSize=14;fillColor=#f1e6fc;fontColor=#1f1530;" vertex="1" parent="1">
+     <mxGeometry x="600" y="120" width="180" height="100" as="geometry"/>
+    </mxCell>
+    <mxCell id="n3" value="&lt;b style=&quot;font-size:16px&quot;&gt;Página web&lt;/b&gt;&lt;br&gt;Mostra os gastos e simula a compra" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;strokeColor=none;fontFamily=Inter;fontSize=14;fillColor=#7a1fc4;fontColor=#ffffff;" vertex="1" parent="1">
+     <mxGeometry x="880" y="120" width="180" height="100" as="geometry"/>
+    </mxCell>
+    <mxCell id="e0" value="e-mail" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7a1fc4;strokeWidth=2;endArrow=open;fontFamily=Inter;fontSize=13;fontColor=#625a70;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="n0" target="n1">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e1" value="todo dia" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7a1fc4;strokeWidth=2;endArrow=open;fontFamily=Inter;fontSize=13;fontColor=#625a70;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="n1" target="n2">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="e2" value="lê" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7a1fc4;strokeWidth=2;endArrow=open;fontFamily=Inter;fontSize=13;fontColor=#625a70;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="n2" target="n3">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="d" value="&lt;b&gt;Quanto sobra até o teto?&lt;/b&gt;&lt;br&gt;Descontando parcelas,&lt;br&gt;assinaturas e a compra" style="rhombus;whiteSpace=wrap;html=1;strokeColor=#7a1fc4;strokeWidth=2;fillColor=#ffffff;fontFamily=Inter;fontSize=13;fontColor=#1f1530;" vertex="1" parent="1">
+     <mxGeometry x="840" y="280" width="260" height="150" as="geometry"/>
+    </mxCell>
+    <mxCell id="e3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7a1fc4;strokeWidth=2;endArrow=open;fontFamily=Inter;fontSize=13;fontColor=#625a70;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="n3" target="d">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="r0" value="&lt;b style=&quot;font-size:16px&quot;&gt;Pode comprar&lt;/b&gt;&lt;br&gt;Sobra o gasto normal do mês ou mais" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;strokeColor=none;fontFamily=Inter;fontSize=14;fillColor=#dff3e6;fontColor=#0b5a3a;" vertex="1" parent="1">
+     <mxGeometry x="420" y="270" width="260" height="64" as="geometry"/>
+    </mxCell>
+    <mxCell id="f0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7a1fc4;strokeWidth=2;endArrow=open;fontFamily=Inter;fontSize=13;fontColor=#625a70;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="d" target="r0">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="r1" value="&lt;b style=&quot;font-size:16px&quot;&gt;Cabe apertado&lt;/b&gt;&lt;br&gt;Sobra pelo menos metade dele" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;strokeColor=none;fontFamily=Inter;fontSize=14;fillColor=#fdeccf;fontColor=#6b3f00;" vertex="1" parent="1">
+     <mxGeometry x="420" y="350" width="260" height="64" as="geometry"/>
+    </mxCell>
+    <mxCell id="f1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7a1fc4;strokeWidth=2;endArrow=open;fontFamily=Inter;fontSize=13;fontColor=#625a70;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="d" target="r1">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+    <mxCell id="r2" value="&lt;b style=&quot;font-size:16px&quot;&gt;Não cabe&lt;/b&gt;&lt;br&gt;Sobra menos da metade" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;strokeColor=none;fontFamily=Inter;fontSize=14;fillColor=#fbe0e2;fontColor=#8a1522;" vertex="1" parent="1">
+     <mxGeometry x="420" y="430" width="260" height="64" as="geometry"/>
+    </mxCell>
+    <mxCell id="f2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7a1fc4;strokeWidth=2;endArrow=open;fontFamily=Inter;fontSize=13;fontColor=#625a70;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="d" target="r2">
+     <mxGeometry relative="1" as="geometry"/>
+    </mxCell>
+   </root>
+  </mxGraphModel>
+ </diagram>
+</mxfile>
