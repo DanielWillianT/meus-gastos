@@ -6,6 +6,8 @@ Tudo roda na conta Google de quem usa, sem servidor e sem custo. A fatura chega 
 
 > Todos os dados deste repositório, incluindo os prints, são inventados.
 
+<img src="docs/fluxo.gif" width="800" alt="Fluxo animado: o CSV sai do app do Nubank, chega ao Gmail, vai para a planilha e a página responde se a compra cabe">
+
 | No celular | No computador |
 |---|---|
 | <img src="docs/celular.png" width="260" alt="Página no celular, com o total da fatura e o simulador"> | <img src="docs/computador.png" width="560" alt="Página no computador, com as faturas do ano"> |
@@ -24,12 +26,7 @@ Tudo roda na conta Google de quem usa, sem servidor e sem custo. A fatura chega 
 
 ## Como funciona
 
-```mermaid
-flowchart LR
-  A[App do Nubank] -->|CSV por e-mail| B[Gmail]
-  B -->|Apps Script, todo dia| C[Google Sheets]
-  C --> D[Página web do Apps Script]
-```
+O desenho completo, com a decisão da compra, está em [`docs/fluxo.drawio`](docs/fluxo.drawio) e abre no [draw.io](https://app.diagrams.net).
 
 1. A pessoa pede o CSV da fatura no app do Nubank.
 2. O Apps Script roda uma vez por dia, acha os e-mails com o CSV e grava os lançamentos.
