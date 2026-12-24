@@ -37,8 +37,11 @@ Não precisa saber programar: é copiar, colar e clicar. Faça no computador. De
 
 ### 1. Peça a fatura em CSV
 
-1. No app do Nubank, abra a fatura do **cartão de crédito** e peça para exportar por e-mail, no formato **CSV**.
-2. Espere o e-mail chegar. O anexo tem um nome como `Nubank_2027-01-09.csv`.
+1. No app do Nubank, abra a fatura do **cartão de crédito**.
+2. Dentro da fatura, toque na opção de exportar e escolha **CSV**.
+3. Espere o e-mail chegar. O anexo tem um nome como `Nubank_2027-01-09.csv`.
+
+<img src="docs/passo-nubank.png" width="720" alt="Desenho dos três passos no app: abrir a fatura do cartão, exportar em CSV e esperar o e-mail">
 
 Atenção: o extrato da conta é outro arquivo e não funciona aqui.
 
@@ -48,6 +51,8 @@ Atenção: o extrato da conta é outro arquivo e não funciona aqui.
 
 1. Abra [sheets.new](https://sheets.new) para criar uma planilha vazia e dê um nome a ela.
 2. No menu, clique em **Extensões > Apps Script**. Abre uma aba nova, com um editor de código.
+
+<img src="docs/passo-planilha.png" width="680" alt="Menu Extensões da planilha, com a opção Apps Script marcada">
 
 ### 3. Cole o código
 
@@ -62,6 +67,8 @@ Atenção: o extrato da conta é outro arquivo e não funciona aqui.
 
 5. Salve com **Ctrl + S**.
 
+<img src="docs/passo-arquivo-html.png" width="520" alt="Botão de mais ao lado de Arquivos, com a opção HTML marcada">
+
 Para copiar um arquivo daqui, abra o arquivo e clique no ícone de copiar, no canto direito.
 
 ### 4. Ligue a leitura automática
@@ -71,6 +78,8 @@ Para copiar um arquivo daqui, abra o arquivo e clique no ícone de copiar, no ca
 3. Pode aparecer o aviso de que o app não foi verificado. Isso acontece porque o script é seu e não passou pela análise do Google. Clique em **Avançado** e depois em **Acessar**.
 4. Confira as permissões e autorize. O script usa o Gmail para achar a fatura, a planilha para gravar as compras e o agendamento para rodar todo dia.
 
+<img src="docs/passo-instalar.png" width="640" alt="Função instalar escolhida no alto do editor e botão Executar">
+
 **Deu certo se** a planilha ganhou uma aba chamada `Gastos`, com as suas compras.
 
 ### 5. Publique a sua página
@@ -79,6 +88,10 @@ Para copiar um arquivo daqui, abra o arquivo e clique no ícone de copiar, no ca
 2. Na engrenagem, escolha **App da Web**.
 3. Em **Executar como**, deixe **Eu**. Em **Quem pode acessar**, escolha **Somente eu**. É isso que mantém os seus gastos privados.
 4. Clique em **Implantar** e copie o link do app da Web.
+
+<img src="docs/passo-implantar.png" width="480" alt="Botão Implantar com a opção Nova implantação marcada">
+
+<img src="docs/passo-web-app.png" width="640" alt="Janela Nova implantação: engrenagem, Executar como Eu, Quem pode acessar Somente eu e botão Implantar">
 
 **Deu certo se** o link abre a página com o total da sua fatura. Salve nos favoritos ou na tela inicial do celular. No celular, entre com a mesma conta Google.
 
