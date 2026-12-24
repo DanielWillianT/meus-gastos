@@ -6,7 +6,7 @@ Tudo roda na conta Google de quem usa, sem VM, sem servidor e sem custo. A fatur
 
 > Todos os dados deste repositório, incluindo os prints, são inventados.
 
-<img src="docs/fluxo.gif" width="800" alt="Fluxo animado: o CSV sai do app do Nubank, passa por Hotmail, Gmail e Apps Script, vira uma planilha que alimenta o Data Studio e a página que responde se a compra cabe">
+<img src="docs/fluxo.gif" width="800" alt="Fluxo animado: o CSV sai do app do Nubank, passa por Hotmail, Gmail e Apps Script, vira uma planilha e alimenta a página que responde se a compra cabe">
 
 | No celular | No computador |
 |---|---|
@@ -31,8 +31,7 @@ O desenho completo, com a decisão da compra, está em [`docs/fluxo.drawio`](doc
 1. A pessoa pede o CSV da fatura no app do Nubank. Se ele chega em outro e-mail, como o Hotmail, uma regra encaminha para o Gmail.
 2. O Apps Script roda uma vez por dia, acha os e-mails com o CSV e grava os lançamentos.
 3. Se a mesma fatura chegar de novo, a versão nova substitui a antiga, sem duplicar.
-4. Um painel no Data Studio, ligado à planilha, serve para conferir os totais. É opcional, e a página não depende dele.
-5. A página é publicada como app da Web do Apps Script, com acesso só para o dono.
+4. A página é publicada como app da Web do Apps Script, com acesso só para o dono.
 
 ## Decisões que valem explicar
 
