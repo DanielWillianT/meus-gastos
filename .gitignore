@@ -1,0 +1,7 @@
+demo/index.html
+node_modules/
+.DS_Store
+
+# Nunca suba faturas de verdade
+*.csv
+!exemplo/*.csv
