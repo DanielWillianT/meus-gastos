@@ -58,7 +58,8 @@ function lerCsv(texto, fatura) {
   }
 
   return linhas.filter(l => l.length >= cab.length && l[iData]).map(l => {
-    const titulo = l[iTitulo].trim();
+    // Sem "=" ou "+" no início, para o texto nunca virar fórmula na planilha.
+    const titulo = l[iTitulo].trim().replace(/^[=+\s]+/, '');
     const valor = lerValor(l[iValor]);
     const p = titulo.match(/^(.*?) - Parcela (\d+)\/(\d+)$/);
     const tipo = /^Pagamento recebido/i.test(titulo) ? 'Pagamento' : valor < 0 ? 'Estorno' : 'Compra';
