@@ -26,9 +26,6 @@
     <mxCell id="gs" value="&lt;b style=&quot;font-size:16px&quot;&gt;Google Sheets&lt;/b&gt;&lt;br&gt;Vira a base com todas as faturas" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;strokeColor=none;fontFamily=Helvetica;fontSize=13;fillColor=#f1e6fc;fontColor=#1f1530;" vertex="1" parent="1">
      <mxGeometry x="850" y="280" width="190" height="90" as="geometry"/>
     </mxCell>
-    <mxCell id="ds" value="&lt;b style=&quot;font-size:16px&quot;&gt;Data Studio&lt;/b&gt;&lt;br&gt;Painel para conferir os números" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;strokeColor=none;fontFamily=Helvetica;fontSize=13;fillColor=#f1e6fc;fontColor=#1f1530;" vertex="1" parent="1">
-     <mxGeometry x="850" y="440" width="190" height="90" as="geometry"/>
-    </mxCell>
     <mxCell id="pw" value="&lt;b style=&quot;font-size:16px&quot;&gt;Página web&lt;/b&gt;&lt;br&gt;HTML publicado pelo Apps Script" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;strokeColor=none;fontFamily=Helvetica;fontSize=13;fillColor=#7a1fc4;fontColor=#ffffff;" vertex="1" parent="1">
      <mxGeometry x="580" y="280" width="190" height="90" as="geometry"/>
     </mxCell>
@@ -42,9 +39,6 @@
      <mxGeometry relative="1" as="geometry"/>
     </mxCell>
     <mxCell id="e12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7a1fc4;strokeWidth=2;endArrow=open;fontFamily=Helvetica;fontSize=12;fontColor=#625a70;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="as" target="gs">
-     <mxGeometry relative="1" as="geometry"/>
-    </mxCell>
-    <mxCell id="e13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7a1fc4;strokeWidth=2;endArrow=open;fontFamily=Helvetica;fontSize=12;fontColor=#625a70;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="gs" target="ds">
      <mxGeometry relative="1" as="geometry"/>
     </mxCell>
     <mxCell id="e14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#7a1fc4;strokeWidth=2;endArrow=open;fontFamily=Helvetica;fontSize=12;fontColor=#625a70;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="gs" target="pw">
